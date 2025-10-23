@@ -1,0 +1,39 @@
+{
+  "justificantes": [
+    {
+      "nombre": "daniela sanabria mendoza",
+      "grupo": "1003",
+      "motivo": "enfermedad mental",
+      "fecha": "20025-10-02",
+      "id": "1"
+    },
+    {
+      "nombre": "perla pamela",
+      "grupo": "1003",
+      "motivo": "enfermedad gastrointestinal ",
+      "fecha": "2025-10-07",
+      "id": "2"
+    },
+    {
+      "nombre": "oscar lopez",
+      "grupo": "1003",
+      "motivo": "enfermedad fisica",
+      "fecha": "2025-10-01",
+      "id": "3"
+    },
+    {
+      "id": "0f4a",
+      "nombre": "DANIELA SANABRIA",
+      "grupo": "DGS 1003",
+      "motivo": "ENFERMEDAD",
+      "fecha": "2025-10-22"
+    },
+    {
+      "id": "2f87",
+      "nombre": "DANIELA SANABRIA",
+      "grupo": "DGS 1003",
+      "motivo": "ENFERMEDAD",
+      "fecha": "54444-05-04"
+    }
+  ]
+}
